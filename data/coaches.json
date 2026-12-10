@@ -16,6 +16,20 @@
       "https://thinkers50.com/media/new-award-and-hall-of-fame-induction",
       "https://www.ibtimes.com/profile/marshall-goldsmith",
       "https://marshallgoldsmith.com/stakeholder-centered-coaching/"
+    ],
+    "endorsements": [
+      {
+        "by": "Alan Mulally",
+        "role": "Former CEO, Ford Motor Company",
+        "type": "Book endorsement saying he worked with Goldsmith as a client",
+        "source": "https://www.penguinrandomhouse.com/books/239189/triggers-by-marshall-goldsmith-and-mark-reiter/9780553550948"
+      },
+      {
+        "by": "Hubert Joly",
+        "role": "Former CEO, Best Buy",
+        "type": "Podcast interview naming Goldsmith as his first coach",
+        "source": "https://ritholtz.com/2021/09/transcript-hubert-joly/"
+      }
     ]
   },
   {
@@ -35,7 +49,8 @@
       "https://shrm.org/about/press-room/shrm-appoints-mark-c--thompson-as-ceo-of-ceo-academy--marillyn-h",
       "https://www.nacdonline.org/speaker-bios/mark-thompson/",
       "https://fortune.com/2025/12/07/mark-thompson-byron-loflin-ceo-ready-leadership-pressure-cooker-hubris-humility-csuite/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Matt Mochary",
@@ -54,6 +69,14 @@
       "https://www.fastcompany.com/90779709/the-coach-takes-the-field",
       "https://en.wikipedia.org/wiki/Matthew_Mochary",
       "https://www.mocharymethod.com/team/matt-mochary"
+    ],
+    "endorsements": [
+      {
+        "by": "Steve Huffman",
+        "role": "CEO, Reddit",
+        "type": "Testimonial in Mochary's own bio document",
+        "source": "https://docs.google.com/document/d/1b0SWiIcSCU-AUCEoctK7BO8ybV3MyaH6nR184Um9CTc/export?format=pdf"
+      }
     ]
   },
   {
@@ -73,7 +96,8 @@
       "https://wikiwand.com/en/articles/Jerry_Colonna_(financier)",
       "https://www.inc.com/author/jerry-colonna",
       "https://www.reboot.io/team/jerry-colonna/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Sanyin Siang",
@@ -92,7 +116,8 @@
       "https://centers.fuqua.duke.edu/cole/team-profile/sanyin-siang/",
       "https://www.conference-board.org/bio/sanyin-siang",
       "https://www.100coaches.com/videos/coaching-legends-marshall-goldsmith-sanyin-siang"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Ram Charan",
@@ -109,6 +134,14 @@
     "sources": [
       "https://www.newsweek.com/corporate-confidant-104811",
       "https://www.conference-board.org/bio/ram-charan"
+    ],
+    "endorsements": [
+      {
+        "by": "Jack Welch",
+        "role": "Former CEO, GE",
+        "type": "Quoted in Newsweek on his long advisory relationship with Charan",
+        "source": "https://www.newsweek.com/corporate-confidant-104811"
+      }
     ]
   },
   {
@@ -126,7 +159,8 @@
     ],
     "sources": [
       "https://ir.kornferry.com/news-events/press-releases/detail/263/korn-ferrys-kevin-cashman-releases-completely-revised-new-edition-of-leadership-from-the-inside-out-becoming-a-leader-for-life"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Alisa Cohn",
@@ -144,7 +178,8 @@
     "sources": [
       "https://www.instituteofcoaching.org/author/cohn-alisa",
       "https://thinkers50.com/coaches50/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Ed Batista",
@@ -162,7 +197,8 @@
     "sources": [
       "https://edbatista.com/about.html",
       "https://explorecourses.stanford.edu/instructor/ebatista"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Mark Moses",
@@ -180,7 +216,8 @@
     "sources": [
       "https://ceocoachinginternational.com/founder/",
       "https://www.allamericanspeakers.com/speakers/Mark-Moses/2012"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Carol Kauffman",
@@ -198,7 +235,8 @@
     "sources": [
       "https://www.instituteofcoaching.org/taxonomy/term/2567",
       "https://www.egonzehnder.com/office/boston/consultant/carol-kauffman"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Manfred Kets de Vries",
@@ -215,7 +253,8 @@
     "sources": [
       "https://www.palgrave.com/978-3-030-62600-6",
       "https://knowledge.insead.edu/leadership-organisations/how-coach-ceo"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Michael Watkins",
@@ -233,7 +272,8 @@
     "sources": [
       "https://www.imd.org/faculty-profile/michael-watkins/",
       "https://mitpressbookstore.mit.edu/book/9781422188613"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Hortense le Gentil",
@@ -251,7 +291,8 @@
     "sources": [
       "https://gothamartists.com/hortense-le-gentil",
       "https://thinkers50.com/coaches50/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "David Noble",
@@ -269,7 +310,8 @@
     "sources": [
       "https://www.instituteofcoaching.org/about/noble-david",
       "https://thinkers50.com/coaches50/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Peter Fuda",
@@ -286,7 +328,8 @@
     "sources": [
       "https://www.harrywalker.com/speakers/peter-fuda/",
       "https://www.allamericanspeakers.com/speakers/397301/Peter-Fuda"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Steve Tappin",
@@ -303,7 +346,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Steve_Tappin",
       "https://www.scmp.com/business/china-business/article/1680798/leadership-coach-steve-tappin-says-chinese-ceos-are-more"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Jim Dethmer",
@@ -319,7 +363,8 @@
     "sources": [
       "https://conscious.is/team/jim-dethmer",
       "https://www.bigspeak.com/speakers/jim-dethmer/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Shirzad Chamine",
@@ -338,7 +383,8 @@
       "https://audible.com.au/author/Shirzad-Chamine/B0064M6CM8",
       "https://www.chicagobooth.edu/careercast/excel-on-the-job-shirzad-chamine",
       "https://thinkers50.com/coaches50/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Cameron Herold",
@@ -356,7 +402,8 @@
     "sources": [
       "https://alpha.entrepreneur.com/author/cameron-herold",
       "https://en.everybodywiki.com/Cameron_Herold"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "John Mattone",
@@ -374,7 +421,8 @@
       "https://sciences.ucf.edu/person/john-mattone/",
       "https://www.laweekly.com/the-coaching-method-that-is-helping-ceos-strengthen-their-leadership-skills/",
       "https://thinkers50.com/coaches50/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Robert Hargrove",
@@ -391,6 +439,14 @@
     "sources": [
       "https://ceo.com/masterful-coaching-founder-ceo-robert-hargrove",
       "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470290358,descCd-authorInfo.html"
+    ],
+    "endorsements": [
+      {
+        "by": "René Jaeggi",
+        "role": "Former chairman, Adidas",
+        "type": "Testimonial on Hargrove's speaker profile",
+        "source": "https://speakinc.com/speakers/Robert-Hargrove"
+      }
     ]
   },
   {
@@ -408,6 +464,14 @@
     "sources": [
       "https://middlemarketcenter.org/about/mike-myatt",
       "https://www.oreilly.com/library/view/hacking-leadership-the/9781118817353/xhtml/AbouttheAuthor.html"
+    ],
+    "endorsements": [
+      {
+        "by": "Joseph J. Trotti",
+        "role": "President and CEO, AIG Aerospace",
+        "type": "Testimonial on N2Growth's site",
+        "source": "https://www.n2growth.com/testimonial/joseph-j-trotti-president-and-ceo-aig-aerospace/"
+      }
     ]
   },
   {
@@ -426,6 +490,14 @@
     "sources": [
       "https://www.conference-board.org/bio/peter-bregman",
       "https://thinkers50.com/coaches50/"
+    ],
+    "endorsements": [
+      {
+        "by": "Brian Gaffney",
+        "role": "CEO, Allianz Global Investors",
+        "type": "Testimonial in Bregman's bio",
+        "source": "https://www.conference-board.org/bio/peter-bregman"
+      }
     ]
   },
   {
@@ -442,7 +514,8 @@
     "sources": [
       "https://oreilly.com/library/view/boundaries-for-leaders/9780062206350/text/About_the_Author.xhtml",
       "https://en.wikipedia.org/wiki/Henry_Cloud"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Anthony Howard",
@@ -459,7 +532,8 @@
     "sources": [
       "https://theceomagazine.com/business/management-leadership/meet-anthony-howard-ceo-whisperer",
       "https://shows.acast.com/the-caring-ceo/episodes/the-ceo-whisperer-dr-anthony-howard-ceo-the-confidere-group"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Steve Radcliffe",
@@ -476,7 +550,8 @@
     "sources": [
       "https://www.informit.com/authors/bio/7a6e4f64-67c1-4974-9b55-8af8593817a6",
       "https://themarketingacademy.org/leadership-plain-and-simple-by-steve-radcliffe/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Kerry Sulkowicz",
@@ -493,7 +568,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Kerry_Sulkowicz",
       "https://acumen.org/team/kerry-j-sulkowicz/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Peter Shaw",
@@ -510,7 +586,8 @@
     "sources": [
       "https://civilserviceworld.com/news/article/coachs-corner",
       "https://www.regent-college.edu/faculty/shaw-peter/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Andrew White",
@@ -527,7 +604,8 @@
     "sources": [
       "https://www.sbs.ox.ac.uk/about-us/people/andrew-white",
       "https://thinkers50.com/coaches50/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Alan Watkins",
@@ -543,7 +621,8 @@
     "sources": [
       "https://integrallife.com/author/alan-watkins",
       "https://www.koganpage.com/general-business-interest/coherence-9781398601185"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "John Blakey",
@@ -560,7 +639,8 @@
     "sources": [
       "https://londonspeakerbureau.com/speaker-profile/john-blakey",
       "https://www.koganpage.com/authors/john-blakey"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Bob Rosen",
@@ -577,7 +657,8 @@
     "sources": [
       "https://leadersmag.com/issues/2014.3_Jul/ROB/LEADERS-Robert-Rosen-Healthy-Companies-International.html",
       "https://www.td.org/user/about/BobRosen"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Dan Ciampa",
@@ -593,7 +674,8 @@
     ],
     "sources": [
       "https://www.porchlightbooks.com/authors/c/d/dan-ciampa-16799424"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Bill Hoogterp",
@@ -610,7 +692,8 @@
     "sources": [
       "https://fortune.com/author/bill-hoogterp/",
       "https://fortune.com/2025/09/13/ceo-coach-to-the-fortune-500-how-top-leaders-use-the-extra-5-rule-to-achieve-breakthroughs/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Dave Bailey",
@@ -627,7 +710,8 @@
     "sources": [
       "https://www.dave-bailey.com/about",
       "https://clarity.fm/foundercoach"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Khalid Halim",
@@ -643,7 +727,8 @@
     "sources": [
       "https://review.firstround.com/articles/khalid-halim/",
       "https://www.reboot.io/about/coaches/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Eric Partaker",
@@ -660,6 +745,14 @@
     "sources": [
       "https://www.crunchbase.com/person/eric-partaker",
       "https://ericpartaker.com/coaching"
+    ],
+    "endorsements": [
+      {
+        "by": "Stephen Kelly",
+        "role": "Former CEO, Sage and Micro Focus",
+        "type": "Testimonial on Partaker's coaching page",
+        "source": "https://ericpartaker.com/coaching"
+      }
     ]
   },
   {
@@ -677,6 +770,14 @@
     "sources": [
       "https://www.monkhouseandcompany.com/dominic-monkhouse/",
       "https://coaches.scalingup.com/coaches/dominic-monkhouse"
+    ],
+    "endorsements": [
+      {
+        "by": "David Howson",
+        "role": "CEO, Six Degrees",
+        "type": "Testimonial on Scaling Up's coach testimonials page",
+        "source": "https://intranet.scalingup.com/testimonial/page/4/"
+      }
     ]
   },
   {
@@ -694,7 +795,8 @@
     "sources": [
       "https://www.mattmunson.me/",
       "https://village.ai/person/matt-munson-MTk3NjE1MDA"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Noah Isaacs",
@@ -710,6 +812,14 @@
     ],
     "sources": [
       "https://www.joinleland.com/noah-isaacs"
+    ],
+    "endorsements": [
+      {
+        "by": "Six founders (first name and initial only)",
+        "role": "Startup founders",
+        "type": "Reviews on Leland, Jan 2026, marked as vouched from work before Leland",
+        "source": "https://www.joinleland.com/noah-isaacs"
+      }
     ]
   },
   {
@@ -726,7 +836,8 @@
     "sources": [
       "https://www.pillar.vc/playlist/vendor/steve-schlafman/",
       "https://creatorlabfm.libsyn.com/podcast/steve-schlafman-partner-at-primary-personal-professional-growth"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Charlie Lang",
@@ -743,7 +854,8 @@
     "sources": [
       "https://asiabusinessoutlook.com/manufacturing/vendor/charlie-lang-empowering-executives-to-elevate-their-impact-and-drive-organizational-success-cid-2992.html",
       "https://www.asiabusinessoutlook.com/leadership/magazine/september-2025-issue-special10-executive-coaches-in-singapore.html"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Peter Hislop",
@@ -759,7 +871,8 @@
     "sources": [
       "https://www.pressreader.com/australia/qantas/20190401/285039805677707",
       "https://www.theceomagazine.com/authors/opinion/peter-hislop/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Joel Trammell",
@@ -774,7 +887,8 @@
     ],
     "sources": [
       "https://www.globenewswire.com/en/news-release/2021/09/14/2297006/0/en/Executive-Coaching-Website-Launched-by-Joel-Trammell-to-Help-with-CEO-Education-and-Training.html"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Krister Ungerböck",
@@ -791,7 +905,8 @@
     "sources": [
       "https://www.ypo.org/profile/krister-ungerbock",
       "https://www.stlpr.org/post/monday-applying-language-leadership-work-and-home"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Ken Gosnell",
@@ -808,7 +923,8 @@
     "sources": [
       "https://kengosnell.medium.com/about",
       "https://medium.com/artlegends/interview-with-ken-gosnell-chief-servant-officer-at-ceo-experience-cxp-4fa31c35c7ba"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Joe Leech",
@@ -824,7 +940,8 @@
     "sources": [
       "https://businessofsoftware.org/speaker/joe-leech-2/",
       "https://mrjoe.uk/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Vijay Rajendran",
@@ -841,7 +958,8 @@
     "sources": [
       "https://www.exec.com/@vijay-rajendran",
       "https://humaninterfaces.co/best-executive-coaches/"
-    ]
+    ],
+    "endorsements": []
   },
   {
     "name": "Andreas Pettersson",
@@ -857,6 +975,7 @@
     "sources": [
       "https://www.leadersadapt.com/best-ceo-coaches/",
       "https://www.sortlist.co.uk/agency/leaders-adapt"
-    ]
+    ],
+    "endorsements": []
   }
 ]
