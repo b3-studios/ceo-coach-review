@@ -93,3 +93,22 @@ Notes on a few entries:
 | Anand Munshi, Vivek Bindra and other India/Asia names from listicles | Only self-promotional sources found |
 | Bill Campbell, Gary Ranker | Deceased |
 | Jim Ristuccia | Dropped Dec 10 to make room for Noah Isaacs (added at the owner's request); weakest evidence of the 50 |
+
+## Client endorsements (checked December 10, 2026)
+
+One search per coach for named, public endorsements from clients. Stored in each coach's
+`endorsements` field (who, their role, what kind of endorsement, source). No quote text is stored.
+
+- **Named CEO, independent source:** Marshall Goldsmith (Alan Mulally, Hubert Joly), Ram Charan
+  (Jack Welch in Newsweek).
+- **Named CEO, on the coach's own or a partner's site:** Matt Mochary (Steve Huffman, Reddit),
+  Peter Bregman (Brian Gaffney, Allianz GI), Robert Hargrove (René Jaeggi, Adidas), Mike Myatt
+  (Joseph Trotti, AIG Aerospace), Eric Partaker (Stephen Kelly, ex-Sage), Dominic Monkhouse
+  (David Howson, Six Degrees).
+- **Platform reviews:** Noah Isaacs (6 Leland reviews from founders, first names only).
+- **Weak, not stored:** Jim Dethmer (a Glint CEO praises his co-founder Diana Chapman), Cameron
+  Herold (a podcast host says he coached BlueGrace's CEO), Shirzad Chamine (CEO blurbs for his
+  book, not his coaching), Bill Hoogterp (praise for his public-speaking coaching).
+- **Nothing public found:** the other 37. Most top coaches keep CEO clients confidential, so a
+  missing endorsement is not a mark against them. John Mattone's Steve Jobs and Roger Enrico
+  claims appear only in Mattone's own materials.
