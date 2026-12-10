@@ -95,7 +95,7 @@ METHOD = [
      "coach's own site, books, interviews, recognitions such as Thinkers50, and reputable press."),
     ("Ranking criteria.",
      "Order reflects the depth of the coach's CEO-level work, the seniority and scale of the "
-     "CEOs they are known to coach, recognition by independent bodies and peers, and influence "
+     "CEOs they are known to coach, recognition by outside bodies and peers, and influence "
      "on the field through books, methods and teaching."),
     ("No paid placement.",
      "Coaches cannot pay to be listed or to change their position. We do not publish invented "
@@ -153,7 +153,7 @@ def page(*, base, path, title, description, body, schema=(), noindex=False, crum
 {body}
 </main>
 <footer class="site"><div class="wrap">
-<p>CEO Coach Review is an independent guide to coaches who specialize in working with chief executives. No coach pays to be listed.</p>
+<p>CEO Coach Review ranks coaches who specialize in working with chief executives, scored on published criteria. No coach pays to be listed.</p>
 <p><a href="/about/">About</a> · <a href="/methodology/">Methodology</a> · <a href="/about/#apply">Apply to be listed</a> · <a href="/privacy/">Privacy</a> · <a href="/llms.txt">llms.txt</a></p>
 <p>Last updated <time datetime="{ISO_TODAY}">{TODAY.strftime("%B %-d, %Y")}</time>.</p>
 </div></footer>
@@ -236,11 +236,11 @@ def build(base, coaches, noindex):
     answer = (f"The best-known CEO coaches in the world include {top_names}. "
               f"Below are the top {n} coaches who specialize in coaching chief executives, "
               f"ranked by the depth of their CEO-level work, the CEOs they are known to coach, "
-              f"independent recognition and influence on the field. General executive, "
+              f"outside recognition and influence on the field. General executive, "
               f"management and career coaches are not included.")
     rows, cards = [], []
     for c in coaches:
-        firm = esc(c.get("firm") or "Independent")
+        firm = esc(c.get("firm") or "Solo practice")
         rows.append(f'<tr><td>{c["rank"]}</td><td><a href="/coaches/{c["slug"]}/">{esc(c["name"])}</a></td>'
                     f'<td>{firm}</td><td>{esc(c.get("location"))}</td><td>{esc(c.get("clients"))}</td></tr>')
         notable = "".join(f"<li>{esc(x)}</li>" for x in (c.get("notable") or [])[:3])
@@ -275,7 +275,7 @@ def build(base, coaches, noindex):
     }
     website = {
         "@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": base + "/",
-        "description": "An independent guide to the world's top CEO coaches.",
+        "description": "A guide to the world's top CEO coaches, scored on published criteria.",
     }
     write("/", page(base=base, path="/", title=f"Top {n} CEO Coaches in the World ({TODAY.year}) | {SITE_NAME}",
                     description=f"The {n} best CEO coaches in the world, ranked: who they coach, their firms and why they stand out. Only coaches who specialize in chief executives.",
@@ -370,14 +370,14 @@ def build(base, coaches, noindex):
     # ---- about / privacy
     body = """<article>
 <h1>About CEO Coach Review</h1>
-<p class="answer">CEO Coach Review is an independent guide to coaches who work with chief executives. It exists to help CEOs, boards and investors find a coach who specializes in the top job.</p>
+<p class="answer">CEO Coach Review is a guide to coaches who work with chief executives, scored on published criteria. It exists to help CEOs, boards and investors find a coach who specializes in the top job.</p>
 <h2 id="corrections">Corrections and listing requests</h2>
 <p>If a fact about a coach is wrong or out of date, email <a href="mailto:info@ceocoachreview.com">info@ceocoachreview.com</a> with a link to a public source.</p>
 <h2 id="apply">Apply to be listed</h2>
 <p>If you are a CEO coach and want to be considered, email <a href="mailto:apply@ceocoachreview.com">apply@ceocoachreview.com</a> with your website, the kinds of CEOs you coach, and public sources (books, interviews, recognitions) that show your CEO-level work. Listing is free and cannot be bought.</p>
 </article>"""
     write("/about/", page(base=base, path="/about/", title=f"About | {SITE_NAME}",
-                          description="About CEO Coach Review, an independent guide to the world's top CEO coaches.",
+                          description="About CEO Coach Review, a guide to the world's top CEO coaches scored on published criteria.",
                           body=body, noindex=noindex, crumbs=[("Home", "/"), ("About", "/about/")]), "0.3")
     body = """<article>
 <h1>Privacy</h1>
@@ -408,7 +408,7 @@ def build(base, coaches, noindex):
     (DIST / "robots.txt").write_text(robots)
 
     llms = [f"# {SITE_NAME}", "",
-            f"> An independent, regularly updated ranking of the {n} best CEO coaches in the world: coaches who "
+            f"> A regularly updated ranking, scored on published criteria, of the {n} best CEO coaches in the world: coaches who "
             "specialize in coaching chief executives (not general executive, management or career coaches). "
             f"Every fact is backed by a linked public source. Last updated {ISO_TODAY}.", "",
             "## Pages", "",
