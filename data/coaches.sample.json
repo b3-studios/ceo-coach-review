@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Sample Coach One",
+    "firm": "Example Advisory",
+    "location": "New York, United States",
+    "website": "https://example.com",
+    "linkedin": null,
+    "summary": "PLACEHOLDER profile used only to preview the layout. Not a real coach. The real list replaces this file.",
+    "clients": "Fortune 500 CEOs",
+    "notable": ["Placeholder fact one", "Placeholder fact two"],
+    "sources": ["https://example.com"]
+  },
+  {
+    "name": "Sample Coach Two",
+    "firm": null,
+    "location": "London, United Kingdom",
+    "website": null,
+    "linkedin": null,
+    "summary": "PLACEHOLDER profile used only to preview the layout. Not a real coach.",
+    "clients": "Venture-backed founder CEOs",
+    "notable": [],
+    "sources": []
+  }
+]

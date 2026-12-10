@@ -1,0 +1,862 @@
+[
+  {
+    "name": "Marshall Goldsmith",
+    "firm": "Marshall Goldsmith Group (Stakeholder Centered Coaching)",
+    "location": "United States",
+    "website": "https://marshallgoldsmith.com",
+    "linkedin": null,
+    "summary": "Marshall Goldsmith created Stakeholder Centered Coaching, a method that measures a leader's behavior change through the people around them. Profiles describe his personal clients as CEOs, with a selective intake and a waiting list. Thinkers50 named a coaching award after him in 2018.",
+    "clients": "CEOs of large global companies",
+    "notable": [
+      "Thinkers50 Management Hall of Fame (2018)",
+      "Thinkers50 Marshall Goldsmith Coaching Award is named after him",
+      "Author of What Got You Here Won't Get You There"
+    ],
+    "sources": [
+      "https://thinkers50.com/media/new-award-and-hall-of-fame-induction",
+      "https://www.ibtimes.com/profile/marshall-goldsmith",
+      "https://marshallgoldsmith.com/stakeholder-centered-coaching/"
+    ]
+  },
+  {
+    "name": "Mark C. Thompson",
+    "firm": "Chief Executive Alliance; CEO Academy (SHRM)",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Mark C. Thompson coaches CEOs and is chairman of the Chief Executive Alliance, a community for CEO peer coaching. Thinkers50 ranked him the top CEO coach and inducted him into its Coaching Legends Hall of Fame in 2023. SHRM appointed him CEO of its CEO Academy, run with Wharton.",
+    "clients": "Fortune 500 and tech CEOs, including the co-CEOs of Waymo and the CEO of Kraft Heinz (per his bios)",
+    "notable": [
+      "Ranked top CEO coach by Thinkers50",
+      "Thinkers50 Coaching Legends Hall of Fame (2023)",
+      "Co-author of CEO Ready (Harvard Business Review Press, 2025)"
+    ],
+    "sources": [
+      "https://shrm.org/about/press-room/shrm-appoints-mark-c--thompson-as-ceo-of-ceo-academy--marillyn-h",
+      "https://www.nacdonline.org/speaker-bios/mark-thompson/",
+      "https://fortune.com/2025/12/07/mark-thompson-byron-loflin-ceo-ready-leadership-pressure-cooker-hubris-humility-csuite/"
+    ]
+  },
+  {
+    "name": "Matt Mochary",
+    "firm": "Mochary Method",
+    "location": "United States",
+    "website": "https://www.mocharymethod.com",
+    "linkedin": null,
+    "summary": "Matt Mochary is a CEO coach to venture-backed tech founders. A 2022 Fast Company profile listed Sam Altman (OpenAI), Brian Armstrong (Coinbase) and Vlad Tenev (Robinhood) among his past or present clients. His coaching method is published free as the Mochary Method.",
+    "clients": "Venture-backed tech founder CEOs",
+    "notable": [
+      "Author of The Great CEO Within",
+      "Profiled by Fast Company (2022) as a leading tech CEO coach",
+      "Wikipedia lists him as CEO coach to Coinbase, Opendoor, Bolt and Clearbit"
+    ],
+    "sources": [
+      "https://www.fastcompany.com/90779709/the-coach-takes-the-field",
+      "https://en.wikipedia.org/wiki/Matthew_Mochary",
+      "https://www.mocharymethod.com/team/matt-mochary"
+    ]
+  },
+  {
+    "name": "Jerry Colonna",
+    "firm": "Reboot",
+    "location": "Boulder, Colorado, United States",
+    "website": "https://www.reboot.io",
+    "linkedin": null,
+    "summary": "Jerry Colonna co-founded and leads Reboot, a coaching and leadership development firm for startup founders and CEOs. He was a venture capitalist who co-founded Flatiron Partners with Fred Wilson before turning to coaching. He is widely referred to as the CEO Whisperer.",
+    "clients": "Startup founder CEOs",
+    "notable": [
+      "Co-founder of Flatiron Partners (1996)",
+      "Author of Reboot: Leadership and the Art of Growing Up (2019) and Reunion (2023)",
+      "Host of the Reboot Podcast"
+    ],
+    "sources": [
+      "https://wikiwand.com/en/articles/Jerry_Colonna_(financier)",
+      "https://www.inc.com/author/jerry-colonna",
+      "https://www.reboot.io/team/jerry-colonna/"
+    ]
+  },
+  {
+    "name": "Sanyin Siang",
+    "firm": "Duke University Coach K Center on Leadership & Ethics",
+    "location": "Durham, North Carolina, United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Sanyin Siang is a CEO coach and the executive director of Duke's Coach K Center on Leadership & Ethics at the Fuqua School of Business. Her profiles say she works with CEOs, boards, tech founders and executive teams. She was the first recipient of the Thinkers50 Marshall Goldsmith Coaching Award.",
+    "clients": "CEOs, boards and tech founders",
+    "notable": [
+      "First winner of the Thinkers50 Marshall Goldsmith Coaching Award",
+      "Thinkers50 Coaching Hall of Fame (2023)",
+      "Author of The Launch Book"
+    ],
+    "sources": [
+      "https://centers.fuqua.duke.edu/cole/team-profile/sanyin-siang/",
+      "https://www.conference-board.org/bio/sanyin-siang",
+      "https://www.100coaches.com/videos/coaching-legends-marshall-goldsmith-sanyin-siang"
+    ]
+  },
+  {
+    "name": "Ram Charan",
+    "firm": null,
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Ram Charan is a long-time coach and adviser to CEOs, best known for his work with GE's Jack Welch and Jeffrey Immelt. His Conference Board bio says he has coached more than a dozen leaders who went on to become CEOs.",
+    "clients": "Fortune 500 CEOs and boards",
+    "notable": [
+      "Co-author of Execution with former Honeywell CEO Larry Bossidy",
+      "Adviser to Jack Welch and Jeffrey Immelt at GE (Newsweek)"
+    ],
+    "sources": [
+      "https://www.newsweek.com/corporate-confidant-104811",
+      "https://www.conference-board.org/bio/ram-charan"
+    ]
+  },
+  {
+    "name": "Kevin Cashman",
+    "firm": "Korn Ferry",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Kevin Cashman leads CEO and executive development at Korn Ferry. He founded LeaderSource, which Korn Ferry acquired in 2006, and the Executive to Leader Institute. His book Leadership from the Inside Out is a core text in many corporate and academic programs.",
+    "clients": "CEOs and senior executives of large companies",
+    "notable": [
+      "Korn Ferry Global Leader of CEO and Executive Development",
+      "Founder of LeaderSource (acquired by Korn Ferry, 2006)",
+      "Author of Leadership from the Inside Out"
+    ],
+    "sources": [
+      "https://ir.kornferry.com/news-events/press-releases/detail/263/korn-ferrys-kevin-cashman-releases-completely-revised-new-edition-of-leadership-from-the-inside-out-becoming-a-leader-for-life"
+    ]
+  },
+  {
+    "name": "Alisa Cohn",
+    "firm": null,
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Alisa Cohn coaches startup founders as they grow into the CEO role. She was named the top startup coach in the world at the 2019 Thinkers50 Marshall Goldsmith Coaching Awards. She is a former startup CFO.",
+    "clients": "Startup and scale-up founder CEOs; also C-suite leaders at large companies",
+    "notable": [
+      "#1 Startup Coach, Thinkers50 Marshall Goldsmith Coaching Awards (2019)",
+      "Author of From Start-Up to Grown-Up",
+      "Thinkers50 Coaches50 (2026)"
+    ],
+    "sources": [
+      "https://www.instituteofcoaching.org/author/cohn-alisa",
+      "https://thinkers50.com/coaches50/"
+    ]
+  },
+  {
+    "name": "Ed Batista",
+    "firm": null,
+    "location": "San Francisco Bay Area, United States",
+    "website": "https://edbatista.com",
+    "linkedin": null,
+    "summary": "Ed Batista is an executive coach whose own bio says most of his clients are technology company CEOs. He taught leadership courses at Stanford's Graduate School of Business for about 15 years, including The Art of Self-Coaching, which he designed.",
+    "clients": "Technology company CEOs",
+    "notable": [
+      "Former lecturer at Stanford GSB",
+      "Co-author of the HBR Guide to Coaching Employees",
+      "Harvard Business Review contributor since 2013"
+    ],
+    "sources": [
+      "https://edbatista.com/about.html",
+      "https://explorecourses.stanford.edu/instructor/ebatista"
+    ]
+  },
+  {
+    "name": "Mark Moses",
+    "firm": "CEO Coaching International",
+    "location": "United States",
+    "website": "https://ceocoachinginternational.com",
+    "linkedin": null,
+    "summary": "Mark Moses founded CEO Coaching International in 2008, a firm whose coaches are former CEOs and which coaches CEOs of companies from about $5M to $1B+ in revenue. He is a former president of both YPO and EO chapters and a past EY Entrepreneur of the Year.",
+    "clients": "CEOs of growth-stage and mid-market companies",
+    "notable": [
+      "Founding Partner, CEO Coaching International",
+      "Author of Make BIG Happen",
+      "EY Entrepreneur of the Year"
+    ],
+    "sources": [
+      "https://ceocoachinginternational.com/founder/",
+      "https://www.allamericanspeakers.com/speakers/Mark-Moses/2012"
+    ]
+  },
+  {
+    "name": "Carol Kauffman",
+    "firm": "Institute of Coaching; Egon Zehnder",
+    "location": "Boston, Massachusetts, United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Carol Kauffman is a co-founder of the Institute of Coaching at Harvard-affiliated McLean Hospital. Her Institute profile says her clients have included many CEOs of Fortune 100 and FTSE 100 companies and their teams. She is a senior leadership advisor at Egon Zehnder.",
+    "clients": "CEOs of Fortune 100 and FTSE 100 companies",
+    "notable": [
+      "Co-founder of the Institute of Coaching",
+      "Co-author of Real-Time Leadership (HBR Press, 2023)",
+      "Shortlisted by Thinkers50 among the top coaches in the world"
+    ],
+    "sources": [
+      "https://www.instituteofcoaching.org/taxonomy/term/2567",
+      "https://www.egonzehnder.com/office/boston/consultant/carol-kauffman"
+    ]
+  },
+  {
+    "name": "Manfred Kets de Vries",
+    "firm": "INSEAD",
+    "location": "France",
+    "website": null,
+    "linkedin": null,
+    "summary": "Manfred Kets de Vries is INSEAD's Distinguished Clinical Professor of Leadership Development and directs its top management program. His book The CEO Whisperer draws on decades of coaching, teaching and researching CEOs.",
+    "clients": "CEOs and top executives",
+    "notable": [
+      "Author of The CEO Whisperer (Palgrave, 2020)",
+      "Program director of INSEAD's The Challenge of Leadership"
+    ],
+    "sources": [
+      "https://www.palgrave.com/978-3-030-62600-6",
+      "https://knowledge.insead.edu/leadership-organisations/how-coach-ceo"
+    ]
+  },
+  {
+    "name": "Michael Watkins",
+    "firm": "Genesis Advisers; IMD",
+    "location": "Lausanne, Switzerland",
+    "website": null,
+    "linkedin": null,
+    "summary": "Michael Watkins is a professor at IMD and co-founder of Genesis Advisers, which coaches leaders, including Fortune 500 CEOs, through transitions. He wrote The First 90 Days, which has sold over 1.5 million copies.",
+    "clients": "New and transitioning CEOs of large companies",
+    "notable": [
+      "Author of The First 90 Days",
+      "Co-founder of Genesis Advisers",
+      "Professor at IMD Business School"
+    ],
+    "sources": [
+      "https://www.imd.org/faculty-profile/michael-watkins/",
+      "https://mitpressbookstore.mit.edu/book/9781422188613"
+    ]
+  },
+  {
+    "name": "Hortense le Gentil",
+    "firm": "JAY Consulting",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Hortense le Gentil is an executive leadership coach who focuses on CEOs and senior executives. She ran a company as CEO for 10 years before coaching. She is a certified Marshall Goldsmith Stakeholder Centered coach and a member of the MG100.",
+    "clients": "CEOs and senior executives",
+    "notable": [
+      "Author of Aligned and The Unlocked Leader",
+      "Thinkers50 Coaches50 (2026)",
+      "Member of Marshall Goldsmith 100 Coaches"
+    ],
+    "sources": [
+      "https://gothamartists.com/hortense-le-gentil",
+      "https://thinkers50.com/coaches50/"
+    ]
+  },
+  {
+    "name": "David Noble",
+    "firm": "VIEW Advisors",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "David Noble founded VIEW Advisors in 2009 and works with CEOs and their teams, boards and investors. He developed a two-on-one coaching method with Carol Kauffman and was named by Thinkers50 among the world's top coaches.",
+    "clients": "CEOs, their leadership teams and boards",
+    "notable": [
+      "Co-author of Real-Time Leadership (HBR Press, 2023)",
+      "Thinkers50 Coaches50 (2026)",
+      "Senior adviser to Egon Zehnder and Oliver Wyman"
+    ],
+    "sources": [
+      "https://www.instituteofcoaching.org/about/noble-david",
+      "https://thinkers50.com/coaches50/"
+    ]
+  },
+  {
+    "name": "Peter Fuda",
+    "firm": "The Alignment Partnership",
+    "location": "Australia",
+    "website": null,
+    "linkedin": null,
+    "summary": "Peter Fuda leads The Alignment Partnership and coaches CEOs through leadership and business transformation. Agency bios say he has coached hundreds of CEOs. He was the first Australian published on transformation in Harvard Business Review.",
+    "clients": "CEOs of large companies such as Mastercard, Microsoft and Mars (per his bio)",
+    "notable": [
+      "Author of Leadership Transformed",
+      "Adjunct Professor at Macquarie Graduate School of Management"
+    ],
+    "sources": [
+      "https://www.harrywalker.com/speakers/peter-fuda/",
+      "https://www.allamericanspeakers.com/speakers/397301/Peter-Fuda"
+    ]
+  },
+  {
+    "name": "Steve Tappin",
+    "firm": "Xinfu",
+    "location": "United Kingdom",
+    "website": null,
+    "linkedin": null,
+    "summary": "Steve Tappin co-founded Xinfu, a firm that coaches top executives and CEOs. He presented the BBC series CEO Guru from 2013 and co-wrote The Secrets of CEOs.",
+    "clients": "CEOs of global and Chinese companies",
+    "notable": [
+      "Presenter of BBC CEO Guru",
+      "Co-author of The Secrets of CEOs and Dream to Last"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Tappin",
+      "https://www.scmp.com/business/china-business/article/1680798/leadership-coach-steve-tappin-says-chinese-ceos-are-more"
+    ]
+  },
+  {
+    "name": "Jim Dethmer",
+    "firm": "The Conscious Leadership Group",
+    "location": "United States",
+    "website": "https://conscious.is",
+    "linkedin": null,
+    "summary": "Jim Dethmer is a founding partner of The Conscious Leadership Group. Its own bio says he has personally worked with over 150 CEOs and their teams.",
+    "clients": "CEOs and their leadership teams",
+    "notable": [
+      "Co-author of The 15 Commitments of Conscious Leadership"
+    ],
+    "sources": [
+      "https://conscious.is/team/jim-dethmer",
+      "https://www.bigspeak.com/speakers/jim-dethmer/"
+    ]
+  },
+  {
+    "name": "Shirzad Chamine",
+    "firm": "Positive Intelligence",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Shirzad Chamine is described in his bios as a C-suite adviser who has coached hundreds of CEOs and their executive teams. He was CEO of an enterprise software company and later chairman of CTI, a large coach-training organization.",
+    "clients": "CEOs and executive teams",
+    "notable": [
+      "Author of the bestseller Positive Intelligence",
+      "Lecturer at Stanford",
+      "Thinkers50 Coaches50 (2026)"
+    ],
+    "sources": [
+      "https://audible.com.au/author/Shirzad-Chamine/B0064M6CM8",
+      "https://www.chicagobooth.edu/careercast/excel-on-the-job-shirzad-chamine",
+      "https://thinkers50.com/coaches50/"
+    ]
+  },
+  {
+    "name": "Cameron Herold",
+    "firm": "COO Alliance",
+    "location": "Canada",
+    "website": null,
+    "linkedin": null,
+    "summary": "Cameron Herold is known as the CEO Whisperer and coaches CEOs of fast-growing companies. He was COO of 1-800-GOT-JUNK? during a period of rapid growth and later founded the COO Alliance.",
+    "clients": "Founder CEOs of growth companies",
+    "notable": [
+      "Former COO of 1-800-GOT-JUNK?",
+      "Author of Double Double",
+      "Founder of the COO Alliance"
+    ],
+    "sources": [
+      "https://alpha.entrepreneur.com/author/cameron-herold",
+      "https://en.everybodywiki.com/Cameron_Herold"
+    ]
+  },
+  {
+    "name": "John Mattone",
+    "firm": "John Mattone Global",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "John Mattone is the founder of the Intelligent Leadership coaching process. His bios say he was executive coach to Apple co-founder Steve Jobs and former PepsiCo CEO Roger Enrico.",
+    "clients": "CEOs and C-suite leaders",
+    "notable": [
+      "Author of The Intelligent Leader",
+      "Thinkers50 Coaches50 (2026)"
+    ],
+    "sources": [
+      "https://sciences.ucf.edu/person/john-mattone/",
+      "https://www.laweekly.com/the-coaching-method-that-is-helping-ceos-strengthen-their-leadership-skills/",
+      "https://thinkers50.com/coaches50/"
+    ]
+  },
+  {
+    "name": "Robert Hargrove",
+    "firm": "Masterful Coaching",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Robert Hargrove founded Masterful Coaching and has coached top leaders for over three decades, from Fortune 500 CEOs to Silicon Valley founders. He is described as a former co-director of the Harvard Leadership Research Project.",
+    "clients": "Fortune 500 CEOs and founders",
+    "notable": [
+      "Author of Masterful Coaching",
+      "Founder of Masterful Coaching"
+    ],
+    "sources": [
+      "https://ceo.com/masterful-coaching-founder-ceo-robert-hargrove",
+      "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470290358,descCd-authorInfo.html"
+    ]
+  },
+  {
+    "name": "Mike Myatt",
+    "firm": "N2Growth",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Mike Myatt founded N2Growth and is widely billed as America's Top CEO Coach. His bios say he has worked directly with more than 150 public company CEOs.",
+    "clients": "Public company CEOs and boards",
+    "notable": [
+      "Author of Leadership Matters and Hacking Leadership",
+      "Former Forbes leadership columnist"
+    ],
+    "sources": [
+      "https://middlemarketcenter.org/about/mike-myatt",
+      "https://www.oreilly.com/library/view/hacking-leadership-the/9781118817353/xhtml/AbouttheAuthor.html"
+    ]
+  },
+  {
+    "name": "Peter Bregman",
+    "firm": "Bregman Partners",
+    "location": "New York, United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Peter Bregman is CEO of Bregman Partners, which coaches and consults to CEOs and their leadership teams. His clients have included the CEO of Allianz Global Investors.",
+    "clients": "CEOs and C-level executives",
+    "notable": [
+      "Author of 18 Minutes",
+      "Host of the Bregman Leadership Podcast",
+      "Thinkers50 Coaches50 (2026)"
+    ],
+    "sources": [
+      "https://www.conference-board.org/bio/peter-bregman",
+      "https://thinkers50.com/coaches50/"
+    ]
+  },
+  {
+    "name": "Henry Cloud",
+    "firm": null,
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Henry Cloud is a clinical psychologist whose publisher bio says he spends most of his time working with CEOs and leadership teams. His book Boundaries for Leaders describes him as a leadership consultant and CEO coach.",
+    "clients": "CEOs and leadership teams",
+    "notable": [
+      "Author of Boundaries for Leaders and co-author of Boundaries"
+    ],
+    "sources": [
+      "https://oreilly.com/library/view/boundaries-for-leaders/9780062206350/text/About_the_Author.xhtml",
+      "https://en.wikipedia.org/wiki/Henry_Cloud"
+    ]
+  },
+  {
+    "name": "Anthony Howard",
+    "firm": "The Confidere Group",
+    "location": "United Kingdom",
+    "website": null,
+    "linkedin": null,
+    "summary": "Anthony Howard, known as the CEO Whisperer, founded The Confidere Group, a team of former chief executives who act as sounding boards to current CEOs. He earlier set up Merryck & Co, a firm that mentors CEOs.",
+    "clients": "Sitting CEOs",
+    "notable": [
+      "Author of Humanise (2015)",
+      "Founder of the Socratic Leader Academy"
+    ],
+    "sources": [
+      "https://theceomagazine.com/business/management-leadership/meet-anthony-howard-ceo-whisperer",
+      "https://shows.acast.com/the-caring-ceo/episodes/the-ceo-whisperer-dr-anthony-howard-ceo-the-confidere-group"
+    ]
+  },
+  {
+    "name": "Steve Radcliffe",
+    "firm": "Steve Radcliffe Associates",
+    "location": "United Kingdom",
+    "website": null,
+    "linkedin": null,
+    "summary": "Steve Radcliffe has worked with hundreds of chief executives, directors and their teams using his Future-Engage-Deliver model. He was a divisional CEO at Tambrands before becoming a coach in 1991.",
+    "clients": "FTSE CEOs and heads of public bodies",
+    "notable": [
+      "Author of Leadership: Plain and Simple",
+      "Clients include former Unilever chairman Niall Fitzgerald (per his publisher)"
+    ],
+    "sources": [
+      "https://www.informit.com/authors/bio/7a6e4f64-67c1-4974-9b55-8af8593817a6",
+      "https://themarketingacademy.org/leadership-plain-and-simple-by-steve-radcliffe/"
+    ]
+  },
+  {
+    "name": "Kerry Sulkowicz",
+    "firm": "Boswell Group",
+    "location": "New York, United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Kerry Sulkowicz is a psychiatrist and psychoanalyst who founded the Boswell Group, which advises CEOs and boards on the psychology of leadership, including CEO transitions and succession. He is a clinical professor of psychiatry at NYU.",
+    "clients": "CEOs and boards of directors",
+    "notable": [
+      "Former president of the American Psychoanalytic Association",
+      "Wrote 'The CEO's Destructive Confidant' (Harvard Business Review, 2004)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kerry_Sulkowicz",
+      "https://acumen.org/team/kerry-j-sulkowicz/"
+    ]
+  },
+  {
+    "name": "Peter Shaw",
+    "firm": "Praesta Partners",
+    "location": "United Kingdom",
+    "website": null,
+    "linkedin": null,
+    "summary": "Peter Shaw is a founding partner of Praesta Partners, a firm that coaches CEOs, board directors and senior teams. He has coached chief executives of multinationals, public bodies and charities, after a career that included three Director General posts in the UK civil service.",
+    "clients": "CEOs, permanent secretaries and board chairs",
+    "notable": [
+      "Founding partner of Praesta Partners (2005)",
+      "Author of many books on leadership"
+    ],
+    "sources": [
+      "https://civilserviceworld.com/news/article/coachs-corner",
+      "https://www.regent-college.edu/faculty/shaw-peter/"
+    ]
+  },
+  {
+    "name": "Andrew White",
+    "firm": "Saïd Business School, University of Oxford",
+    "location": "Oxford, United Kingdom",
+    "website": "https://www.sbs.ox.ac.uk/about-us/people/andrew-white",
+    "linkedin": null,
+    "summary": "Andrew White is a Senior Fellow at Oxford's Saïd Business School, where he coaches CEOs and their senior teams and directs the Advanced Management and Leadership Programme.",
+    "clients": "CEOs and senior teams",
+    "notable": [
+      "Thinkers50 Coaches50 (2026)",
+      "Host of the Leadership2050 podcast"
+    ],
+    "sources": [
+      "https://www.sbs.ox.ac.uk/about-us/people/andrew-white",
+      "https://thinkers50.com/coaches50/"
+    ]
+  },
+  {
+    "name": "Alan Watkins",
+    "firm": "Complete Coherence",
+    "location": "United Kingdom",
+    "website": null,
+    "linkedin": null,
+    "summary": "Dr Alan Watkins is a physician and neuroscientist who founded Complete Coherence and has coached top executives for many years. His CEO coaching often includes tracking the leader's physiology across a working day.",
+    "clients": "CEOs and senior executives",
+    "notable": [
+      "Author of Coherence: The Secret Science of Brilliant Leadership"
+    ],
+    "sources": [
+      "https://integrallife.com/author/alan-watkins",
+      "https://www.koganpage.com/general-business-interest/coherence-9781398601185"
+    ]
+  },
+  {
+    "name": "John Blakey",
+    "firm": "The Trusted Executive",
+    "location": "Solihull, United Kingdom",
+    "website": null,
+    "linkedin": null,
+    "summary": "Dr John Blakey is a former FTSE 100 international managing director who has worked with over 130 CEOs from 22 countries. He now works with a small number of purpose-driven CEOs.",
+    "clients": "Purpose-driven and B Corp CEOs",
+    "notable": [
+      "Author of The Trusted Executive and Force for Good",
+      "Co-author of Challenging Coaching"
+    ],
+    "sources": [
+      "https://londonspeakerbureau.com/speaker-profile/john-blakey",
+      "https://www.koganpage.com/authors/john-blakey"
+    ]
+  },
+  {
+    "name": "Bob Rosen",
+    "firm": "Healthy Companies International",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Bob Rosen is an organizational psychologist and CEO adviser who founded Healthy Companies in 1988. He has interviewed hundreds of CEOs in dozens of countries for his research.",
+    "clients": "CEOs and senior teams",
+    "notable": [
+      "Author of the New York Times bestseller Grounded",
+      "Author of Conscious"
+    ],
+    "sources": [
+      "https://leadersmag.com/issues/2014.3_Jul/ROB/LEADERS-Robert-Rosen-Healthy-Companies-International.html",
+      "https://www.td.org/user/about/BobRosen"
+    ]
+  },
+  {
+    "name": "Dan Ciampa",
+    "firm": null,
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Dan Ciampa advises CEOs on transitions and top-level organization. He was chairman and CEO of Rath & Strong and was named by Businessweek among the top five CEO advisers.",
+    "clients": "New CEOs and boards",
+    "notable": [
+      "Co-author of Right from the Start with Michael Watkins",
+      "Former chairman and CEO of Rath & Strong"
+    ],
+    "sources": [
+      "https://www.porchlightbooks.com/authors/c/d/dan-ciampa-16799424"
+    ]
+  },
+  {
+    "name": "Bill Hoogterp",
+    "firm": "LifeHikes",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Bill Hoogterp writes Fortune's 'CEO coach to the Fortune 500' column. Fortune says he has advised dozens of Fortune 500 CEOs.",
+    "clients": "Fortune 500 CEOs",
+    "notable": [
+      "Fortune columnist",
+      "Founder of LifeHikes"
+    ],
+    "sources": [
+      "https://fortune.com/author/bill-hoogterp/",
+      "https://fortune.com/2025/09/13/ceo-coach-to-the-fortune-500-how-top-leaders-use-the-extra-5-rule-to-achieve-breakthroughs/"
+    ]
+  },
+  {
+    "name": "Dave Bailey",
+    "firm": "The Founder Coach",
+    "location": "London, United Kingdom",
+    "website": "https://www.dave-bailey.com",
+    "linkedin": null,
+    "summary": "Dave Bailey is a CEO coach for founders of venture-backed tech companies. His site says he has coached 250+ venture-backed CEOs from Series A to D. He was an early builder at Delivery Hero before coaching full time.",
+    "clients": "Venture-backed founder CEOs",
+    "notable": [
+      "Host of The Founder Coach Podcast",
+      "Lead mentor at Google's accelerator program"
+    ],
+    "sources": [
+      "https://www.dave-bailey.com/about",
+      "https://clarity.fm/foundercoach"
+    ]
+  },
+  {
+    "name": "Khalid Halim",
+    "firm": "Reboot",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Khalid Halim co-founded Reboot with Jerry Colonna and Dan Putt in 2014 and coaches startup founders and leaders. He has advised leadership at Coinbase, Lyft and Checkr.",
+    "clients": "Startup founder CEOs",
+    "notable": [
+      "Co-founder of Reboot"
+    ],
+    "sources": [
+      "https://review.firstround.com/articles/khalid-halim/",
+      "https://www.reboot.io/about/coaches/"
+    ]
+  },
+  {
+    "name": "Eric Partaker",
+    "firm": "Eric Partaker & Co",
+    "location": "United Kingdom",
+    "website": "https://ericpartaker.com",
+    "linkedin": null,
+    "summary": "Eric Partaker is a CEO coach for founders and scale-up CEOs. He previously advised Fortune 50 CEOs at McKinsey, helped build Skype and co-founded the Chilango restaurant chain.",
+    "clients": "Founder and scale-up CEOs",
+    "notable": [
+      "CEO of the Year, Business Excellence Awards (2019)",
+      "Author of The 3 Alarms"
+    ],
+    "sources": [
+      "https://www.crunchbase.com/person/eric-partaker",
+      "https://ericpartaker.com/coaching"
+    ]
+  },
+  {
+    "name": "Dominic Monkhouse",
+    "firm": "Monkhouse & Company",
+    "location": "United Kingdom",
+    "website": "https://www.monkhouseandcompany.com",
+    "linkedin": null,
+    "summary": "Dominic Monkhouse founded Monkhouse & Company in 2014 to coach CEOs of UK scale-ups and has coached more than 200 founders. He ran Rackspace EMEA and Peer 1 Hosting EMEA before coaching.",
+    "clients": "CEOs of UK scale-up companies",
+    "notable": [
+      "Former MD of Rackspace EMEA",
+      "Host of the Scale To Win podcast"
+    ],
+    "sources": [
+      "https://www.monkhouseandcompany.com/dominic-monkhouse/",
+      "https://coaches.scalingup.com/coaches/dominic-monkhouse"
+    ]
+  },
+  {
+    "name": "Matt Munson",
+    "firm": "Sanity Labs",
+    "location": "Los Angeles, California, United States",
+    "website": "https://www.mattmunson.me",
+    "linkedin": null,
+    "summary": "Matt Munson is a CEO coach who founded Sanity Labs in 2019 to coach founders of venture-backed and bootstrapped companies. He was founder and CEO of Twenty20, acquired by Envato in 2019.",
+    "clients": "Early-stage founder CEOs",
+    "notable": [
+      "Founder of Twenty20 (acquired by Envato)",
+      "Host of The Sanity Pod"
+    ],
+    "sources": [
+      "https://www.mattmunson.me/",
+      "https://village.ai/person/matt-munson-MTk3NjE1MDA"
+    ]
+  },
+  {
+    "name": "Steve Schlafman",
+    "firm": "High Output",
+    "location": "New York, United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Steve Schlafman founded High Output, a New York coaching firm that works with founders and CEOs. He was a venture investor at Primary Venture Partners and RRE Ventures before coaching.",
+    "clients": "Startup founders and CEOs",
+    "notable": [
+      "Former VC at Primary Venture Partners and RRE Ventures"
+    ],
+    "sources": [
+      "https://www.pillar.vc/playlist/vendor/steve-schlafman/",
+      "https://creatorlabfm.libsyn.com/podcast/steve-schlafman-partner-at-primary-personal-professional-growth"
+    ]
+  },
+  {
+    "name": "Charlie Lang",
+    "firm": "CEO Coach",
+    "location": "Asia",
+    "website": null,
+    "linkedin": null,
+    "summary": "Charlie Lang runs the practice CEO Coach and coaches CEOs, presidents, managing directors and their teams in Asia. He was a regional CEO for Asia Pacific before becoming one of the first professionally trained executive coaches in Asia in 2002.",
+    "clients": "CEOs and managing directors in Asia",
+    "notable": [
+      "Author of The Coach Factor and The Groupness Factor",
+      "Named among Singapore's top executive coaches by Asia Business Outlook (2025)"
+    ],
+    "sources": [
+      "https://asiabusinessoutlook.com/manufacturing/vendor/charlie-lang-empowering-executives-to-elevate-their-impact-and-drive-organizational-success-cid-2992.html",
+      "https://www.asiabusinessoutlook.com/leadership/magazine/september-2025-issue-special10-executive-coaches-in-singapore.html"
+    ]
+  },
+  {
+    "name": "Peter Hislop",
+    "firm": "To Lead (Hislop Group)",
+    "location": "Australia",
+    "website": "https://tolead.com.au",
+    "linkedin": null,
+    "summary": "Peter Hislop founded the Hislop Group in 1990 and coaches ASX-listed CEOs and boards. A 2019 profile says he specializes in teaching ASX top 50 CEOs and potential CEOs to be better leaders.",
+    "clients": "CEOs of ASX-listed companies",
+    "notable": [
+      "Host of the SHIFT podcast"
+    ],
+    "sources": [
+      "https://www.pressreader.com/australia/qantas/20190401/285039805677707",
+      "https://www.theceomagazine.com/authors/opinion/peter-hislop/"
+    ]
+  },
+  {
+    "name": "Joel Trammell",
+    "firm": "American CEO",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Joel Trammell is a serial entrepreneur who launched a CEO coaching initiative through American CEO in 2021. His book The CEO Tightrope is about the specific job of the chief executive.",
+    "clients": "New and experienced CEOs",
+    "notable": [
+      "Author of The CEO Tightrope (2014)"
+    ],
+    "sources": [
+      "https://www.globenewswire.com/en/news-release/2021/09/14/2297006/0/en/Executive-Coaching-Website-Launched-by-Joel-Trammell-to-Help-with-CEO-Education-and-Training.html"
+    ]
+  },
+  {
+    "name": "Krister Ungerböck",
+    "firm": "Courageous Growth",
+    "location": "St. Louis, Missouri, United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Krister Ungerböck is a former CEO of a global software company who now coaches CEOs of midsize growth companies through his firm Courageous Growth.",
+    "clients": "CEOs of growth companies with 50 to 500 employees",
+    "notable": [
+      "Author of 22 Talk Shifts",
+      "YPO member"
+    ],
+    "sources": [
+      "https://www.ypo.org/profile/krister-ungerbock",
+      "https://www.stlpr.org/post/monday-applying-language-leadership-work-and-home"
+    ]
+  },
+  {
+    "name": "Ken Gosnell",
+    "firm": "CEO Experience (CXP)",
+    "location": "United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Ken Gosnell founded CEO Experience (CXP), which coaches and runs monthly retreats for CEOs, with a focus on Christian business leaders.",
+    "clients": "Christian CEOs and business owners",
+    "notable": [
+      "Author of Well Done",
+      "Entrepreneur contributor"
+    ],
+    "sources": [
+      "https://kengosnell.medium.com/about",
+      "https://medium.com/artlegends/interview-with-ken-gosnell-chief-servant-officer-at-ceo-experience-cxp-4fa31c35c7ba"
+    ]
+  },
+  {
+    "name": "Joe Leech",
+    "firm": "MrJoe",
+    "location": "United Kingdom",
+    "website": "https://mrjoe.uk",
+    "linkedin": "https://www.linkedin.com/in/joeleech",
+    "summary": "Joe Leech coaches CEOs of start-ups, high-growth tech companies and large corporates, and says he works with only six CEOs a year.",
+    "clients": "Tech start-up and scale-up CEOs",
+    "notable": [
+      "Host of The Modern CEO podcast"
+    ],
+    "sources": [
+      "https://businessofsoftware.org/speaker/joe-leech-2/",
+      "https://mrjoe.uk/"
+    ]
+  },
+  {
+    "name": "Vijay Rajendran",
+    "firm": "My Startup System",
+    "location": "Silicon Valley, United States",
+    "website": "https://mystartupsystem.com",
+    "linkedin": "https://www.linkedin.com/in/vijayarajendran/",
+    "summary": "Vijay Rajendran coaches founder-CEOs after their seed or Series A round. He led portfolio value at 500 Global before coaching and teaches startup leadership at UC Berkeley.",
+    "clients": "Seed and Series A founder CEOs",
+    "notable": [
+      "Former head of portfolio value at 500 Global",
+      "Author of The Funding Framework (2025)"
+    ],
+    "sources": [
+      "https://www.exec.com/@vijay-rajendran",
+      "https://humaninterfaces.co/best-executive-coaches/"
+    ]
+  },
+  {
+    "name": "Andreas Pettersson",
+    "firm": "Leaders ADAPT",
+    "location": "United States",
+    "website": "https://www.leadersadapt.com",
+    "linkedin": null,
+    "summary": "Andreas Pettersson is a former tech CEO who coaches CEOs of owner-led companies, mostly with $1M to $50M in revenue. He founded and exited Arcules, an AI company backed by Canon.",
+    "clients": "CEOs of owner-led growth companies",
+    "notable": [
+      "Host of the ADAPT or Die podcast"
+    ],
+    "sources": [
+      "https://www.leadersadapt.com/best-ceo-coaches/",
+      "https://www.sortlist.co.uk/agency/leaders-adapt"
+    ]
+  },
+  {
+    "name": "Jim Ristuccia",
+    "firm": "Vistage",
+    "location": "San Diego, California, United States",
+    "website": null,
+    "linkedin": null,
+    "summary": "Jim Ristuccia is a CEO coach and Vistage peer advisory chair in San Diego who spent 25 years as a CEO. San Diego State's Zahn Center lists him as a CEO adviser who helps founders scale.",
+    "clients": "Founder CEOs of growing companies",
+    "notable": [
+      "Vistage chair"
+    ],
+    "sources": [
+      "https://zahncenter.sdsu.edu/directory/jim",
+      "https://canvasrebel.com/?p=509641"
+    ]
+  }
+]
