@@ -30,7 +30,12 @@
         "type": "Podcast interview naming Goldsmith as his first coach",
         "source": "https://ritholtz.com/2021/09/transcript-hubert-joly/"
       }
-    ]
+    ],
+    "pricing": {
+      "published": false,
+      "price": "About $250,000 for roughly 18 months, paid only if the client improves (press reports, not a current rate card)",
+      "source": "press reports"
+    }
   },
   {
     "name": "Mark C. Thompson",
@@ -50,7 +55,12 @@
       "https://www.nacdonline.org/speaker-bios/mark-thompson/",
       "https://fortune.com/2025/12/07/mark-thompson-byron-loflin-ceo-ready-leadership-pressure-cooker-hubris-humility-csuite/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Matt Mochary",
@@ -77,7 +87,12 @@
         "type": "Testimonial in Mochary's own bio document",
         "source": "https://docs.google.com/document/d/1b0SWiIcSCU-AUCEoctK7BO8ybV3MyaH6nR184Um9CTc/export?format=pdf"
       }
-    ]
+    ],
+    "pricing": {
+      "published": true,
+      "price": "Flagship 1:1 coaching begins at $10,000 per month (firm-wide; options for earlier-stage companies)",
+      "source": "https://www.mocharymethod.com/"
+    }
   },
   {
     "name": "Jerry Colonna",
@@ -97,7 +112,12 @@
       "https://www.inc.com/author/jerry-colonna",
       "https://www.reboot.io/team/jerry-colonna/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": "Reboot: about $2,500 per month for two meetings (VC founder wiki)",
+      "source": "https://founders.goldengate.vc/resources/talent-vendors/executive-coaches"
+    }
   },
   {
     "name": "Sanyin Siang",
@@ -117,7 +137,12 @@
       "https://www.conference-board.org/bio/sanyin-siang",
       "https://www.100coaches.com/videos/coaching-legends-marshall-goldsmith-sanyin-siang"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Ram Charan",
@@ -142,7 +167,12 @@
         "type": "Quoted in Newsweek on his long advisory relationship with Charan",
         "source": "https://www.newsweek.com/corporate-confidant-104811"
       }
-    ]
+    ],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Kevin Cashman",
@@ -160,7 +190,12 @@
     "sources": [
       "https://ir.kornferry.com/news-events/press-releases/detail/263/korn-ferrys-kevin-cashman-releases-completely-revised-new-edition-of-leadership-from-the-inside-out-becoming-a-leader-for-life"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Alisa Cohn",
@@ -179,7 +214,12 @@
       "https://www.instituteofcoaching.org/author/cohn-alisa",
       "https://thinkers50.com/coaches50/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Ed Batista",
@@ -198,7 +238,12 @@
       "https://edbatista.com/about.html",
       "https://explorecourses.stanford.edu/instructor/ebatista"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": true,
+      "price": "$1,750 per session; a typical year is $20,000 to $35,000, billed quarterly",
+      "source": "https://edbatista.com/logistics.html"
+    }
   },
   {
     "name": "Mark Moses",
@@ -217,7 +262,12 @@
       "https://ceocoachinginternational.com/founder/",
       "https://www.allamericanspeakers.com/speakers/Mark-Moses/2012"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Carol Kauffman",
@@ -236,7 +286,12 @@
       "https://www.instituteofcoaching.org/taxonomy/term/2567",
       "https://www.egonzehnder.com/office/boston/consultant/carol-kauffman"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Manfred Kets de Vries",
@@ -254,7 +309,12 @@
       "https://www.palgrave.com/978-3-030-62600-6",
       "https://knowledge.insead.edu/leadership-organisations/how-coach-ceo"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Michael Watkins",
@@ -273,7 +333,12 @@
       "https://www.imd.org/faculty-profile/michael-watkins/",
       "https://mitpressbookstore.mit.edu/book/9781422188613"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Hortense le Gentil",
@@ -292,7 +357,12 @@
       "https://gothamartists.com/hortense-le-gentil",
       "https://thinkers50.com/coaches50/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "David Noble",
@@ -311,7 +381,12 @@
       "https://www.instituteofcoaching.org/about/noble-david",
       "https://thinkers50.com/coaches50/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Peter Fuda",
@@ -329,7 +404,12 @@
       "https://www.harrywalker.com/speakers/peter-fuda/",
       "https://www.allamericanspeakers.com/speakers/397301/Peter-Fuda"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Steve Tappin",
@@ -347,7 +427,12 @@
       "https://en.wikipedia.org/wiki/Steve_Tappin",
       "https://www.scmp.com/business/china-business/article/1680798/leadership-coach-steve-tappin-says-chinese-ceos-are-more"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Jim Dethmer",
@@ -364,7 +449,12 @@
       "https://conscious.is/team/jim-dethmer",
       "https://www.bigspeak.com/speakers/jim-dethmer/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Shirzad Chamine",
@@ -384,7 +474,12 @@
       "https://www.chicagobooth.edu/careercast/excel-on-the-job-shirzad-chamine",
       "https://thinkers50.com/coaches50/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Cameron Herold",
@@ -403,7 +498,12 @@
       "https://alpha.entrepreneur.com/author/cameron-herold",
       "https://en.everybodywiki.com/Cameron_Herold"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "John Mattone",
@@ -422,7 +522,12 @@
       "https://www.laweekly.com/the-coaching-method-that-is-helping-ceos-strengthen-their-leadership-skills/",
       "https://thinkers50.com/coaches50/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Robert Hargrove",
@@ -447,7 +552,12 @@
         "type": "Testimonial on Hargrove's speaker profile",
         "source": "https://speakinc.com/speakers/Robert-Hargrove"
       }
-    ]
+    ],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Mike Myatt",
@@ -472,7 +582,12 @@
         "type": "Testimonial on N2Growth's site",
         "source": "https://www.n2growth.com/testimonial/joseph-j-trotti-president-and-ceo-aig-aerospace/"
       }
-    ]
+    ],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Peter Bregman",
@@ -498,7 +613,12 @@
         "type": "Testimonial in Bregman's bio",
         "source": "https://www.conference-board.org/bio/peter-bregman"
       }
-    ]
+    ],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Henry Cloud",
@@ -515,7 +635,12 @@
       "https://oreilly.com/library/view/boundaries-for-leaders/9780062206350/text/About_the_Author.xhtml",
       "https://en.wikipedia.org/wiki/Henry_Cloud"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Anthony Howard",
@@ -533,7 +658,12 @@
       "https://theceomagazine.com/business/management-leadership/meet-anthony-howard-ceo-whisperer",
       "https://shows.acast.com/the-caring-ceo/episodes/the-ceo-whisperer-dr-anthony-howard-ceo-the-confidere-group"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Steve Radcliffe",
@@ -551,7 +681,12 @@
       "https://www.informit.com/authors/bio/7a6e4f64-67c1-4974-9b55-8af8593817a6",
       "https://themarketingacademy.org/leadership-plain-and-simple-by-steve-radcliffe/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Kerry Sulkowicz",
@@ -569,7 +704,12 @@
       "https://en.wikipedia.org/wiki/Kerry_Sulkowicz",
       "https://acumen.org/team/kerry-j-sulkowicz/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Peter Shaw",
@@ -587,7 +727,12 @@
       "https://civilserviceworld.com/news/article/coachs-corner",
       "https://www.regent-college.edu/faculty/shaw-peter/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Andrew White",
@@ -605,7 +750,12 @@
       "https://www.sbs.ox.ac.uk/about-us/people/andrew-white",
       "https://thinkers50.com/coaches50/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Alan Watkins",
@@ -622,7 +772,12 @@
       "https://integrallife.com/author/alan-watkins",
       "https://www.koganpage.com/general-business-interest/coherence-9781398601185"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "John Blakey",
@@ -640,7 +795,12 @@
       "https://londonspeakerbureau.com/speaker-profile/john-blakey",
       "https://www.koganpage.com/authors/john-blakey"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Bob Rosen",
@@ -658,7 +818,12 @@
       "https://leadersmag.com/issues/2014.3_Jul/ROB/LEADERS-Robert-Rosen-Healthy-Companies-International.html",
       "https://www.td.org/user/about/BobRosen"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Dan Ciampa",
@@ -675,7 +840,12 @@
     "sources": [
       "https://www.porchlightbooks.com/authors/c/d/dan-ciampa-16799424"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Bill Hoogterp",
@@ -693,7 +863,12 @@
       "https://fortune.com/author/bill-hoogterp/",
       "https://fortune.com/2025/09/13/ceo-coach-to-the-fortune-500-how-top-leaders-use-the-extra-5-rule-to-achieve-breakthroughs/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Dave Bailey",
@@ -711,7 +886,12 @@
       "https://www.dave-bailey.com/about",
       "https://clarity.fm/foundercoach"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Khalid Halim",
@@ -728,7 +908,12 @@
       "https://review.firstround.com/articles/khalid-halim/",
       "https://www.reboot.io/about/coaches/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": "Reboot: about $2,500 per month for two meetings (VC founder wiki)",
+      "source": "https://founders.goldengate.vc/resources/talent-vendors/executive-coaches"
+    }
   },
   {
     "name": "Eric Partaker",
@@ -753,7 +938,12 @@
         "type": "Testimonial on Partaker's coaching page",
         "source": "https://ericpartaker.com/coaching"
       }
-    ]
+    ],
+    "pricing": {
+      "published": true,
+      "price": "Retained 1:1 coaching $80,000 per year; group programs about $5,000 to $6,400",
+      "source": "https://ericpartaker.com/blog/ceo-coaching-guide"
+    }
   },
   {
     "name": "Dominic Monkhouse",
@@ -778,7 +968,12 @@
         "type": "Testimonial on Scaling Up's coach testimonials page",
         "source": "https://intranet.scalingup.com/testimonial/page/4/"
       }
-    ]
+    ],
+    "pricing": {
+      "published": true,
+      "price": "Annual retainer of £4,400 to £12,500 per month after an initial planning session",
+      "source": "https://monkhouseandcompany.com/how-much-does-a-business-coach-cost"
+    }
   },
   {
     "name": "Matt Munson",
@@ -796,31 +991,60 @@
       "https://www.mattmunson.me/",
       "https://village.ai/person/matt-munson-MTk3NjE1MDA"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": "$3,500 per month pre-Series A, $5,500 post-Series A, two 80-minute sessions (VC founder wiki)",
+      "source": "https://founders.goldengate.vc/resources/talent-vendors/executive-coaches"
+    }
   },
   {
     "name": "Noah Isaacs",
     "firm": "Realize HQ",
     "location": "New York, United States",
     "website": "https://realizehq.com",
-    "linkedin": null,
-    "summary": "Noah Isaacs is a CEO coach for founders of seed to Series A companies, and has coached more than a dozen CEOs through Realize HQ since January 2025. He co-founded Bowery Valuation and ran it as co-CEO from zero to over 300 people, raising over $80M from investors including Goldman Sachs and Capital One.",
-    "clients": "Seed to Series A founder CEOs, including CEOs backed by Y Combinator, Khosla Ventures, Founders Fund and General Catalyst (per his profile)",
+    "linkedin": "https://www.linkedin.com/in/noah-b-isaacs/",
+    "summary": "Noah Isaacs is a CEO coach for founders of seed to Series B companies, and has coached more than a dozen CEOs through Realize HQ since January 2025. He co-founded Bowery Valuation and ran it as co-CEO from zero to over 300 people, raising over $80M from investors including Goldman Sachs and Capital One.",
+    "clients": "Seed to Series B founder CEOs, including CEOs backed by Y Combinator, Khosla Ventures, Founders Fund and General Catalyst (per his profile)",
     "notable": [
       "Co-founder and former co-CEO of Bowery Valuation",
       "Bowery named one of North America's fastest-growing companies by Deloitte (2022)"
     ],
     "sources": [
-      "https://www.joinleland.com/noah-isaacs"
+      "https://www.joinleland.com/noah-isaacs",
+      "https://www.linkedin.com/in/noah-b-isaacs/"
     ],
     "endorsements": [
       {
+        "by": "Kat Lau",
+        "role": "CEO, Stuf",
+        "type": "Client quote in his LinkedIn About section",
+        "source": "https://www.linkedin.com/in/noah-b-isaacs/"
+      },
+      {
+        "by": "Jean-Michael Diei",
+        "role": "CEO, PropRise",
+        "type": "Client quote in his LinkedIn About section and a Leland review",
+        "source": "https://www.linkedin.com/in/noah-b-isaacs/"
+      },
+      {
+        "by": "Andrés Perez",
+        "role": "CEO, AltScore",
+        "type": "Client quote in his LinkedIn About section",
+        "source": "https://www.linkedin.com/in/noah-b-isaacs/"
+      },
+      {
         "by": "Six founders (first name and initial only)",
         "role": "Startup founders",
-        "type": "Reviews on Leland, Jan 2026, marked as vouched from work before Leland",
+        "type": "Reviews on Leland, Jan 2026",
         "source": "https://www.joinleland.com/noah-isaacs"
       }
-    ]
+    ],
+    "pricing": {
+      "published": true,
+      "price": "$6,000 per month (80 minutes every two weeks plus time between sessions, month to month); $1,000 per hour on Leland",
+      "source": "https://www.linkedin.com/in/noah-b-isaacs/"
+    }
   },
   {
     "name": "Steve Schlafman",
@@ -837,7 +1061,12 @@
       "https://www.pillar.vc/playlist/vendor/steve-schlafman/",
       "https://creatorlabfm.libsyn.com/podcast/steve-schlafman-partner-at-primary-personal-professional-growth"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Charlie Lang",
@@ -855,7 +1084,12 @@
       "https://asiabusinessoutlook.com/manufacturing/vendor/charlie-lang-empowering-executives-to-elevate-their-impact-and-drive-organizational-success-cid-2992.html",
       "https://www.asiabusinessoutlook.com/leadership/magazine/september-2025-issue-special10-executive-coaches-in-singapore.html"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Peter Hislop",
@@ -872,7 +1106,12 @@
       "https://www.pressreader.com/australia/qantas/20190401/285039805677707",
       "https://www.theceomagazine.com/authors/opinion/peter-hislop/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Joel Trammell",
@@ -888,7 +1127,12 @@
     "sources": [
       "https://www.globenewswire.com/en/news-release/2021/09/14/2297006/0/en/Executive-Coaching-Website-Launched-by-Joel-Trammell-to-Help-with-CEO-Education-and-Training.html"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Krister Ungerböck",
@@ -906,7 +1150,12 @@
       "https://www.ypo.org/profile/krister-ungerbock",
       "https://www.stlpr.org/post/monday-applying-language-leadership-work-and-home"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Ken Gosnell",
@@ -924,7 +1173,12 @@
       "https://kengosnell.medium.com/about",
       "https://medium.com/artlegends/interview-with-ken-gosnell-chief-servant-officer-at-ceo-experience-cxp-4fa31c35c7ba"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Joe Leech",
@@ -941,7 +1195,12 @@
       "https://businessofsoftware.org/speaker/joe-leech-2/",
       "https://mrjoe.uk/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": false,
+      "price": null,
+      "source": null
+    }
   },
   {
     "name": "Vijay Rajendran",
@@ -959,7 +1218,12 @@
       "https://www.exec.com/@vijay-rajendran",
       "https://humaninterfaces.co/best-executive-coaches/"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": true,
+      "price": "Marketplace listings: $225 per hour (Leland), $480 per month (MentorCruise)",
+      "source": "https://www.leland.com"
+    }
   },
   {
     "name": "Andreas Pettersson",
@@ -976,6 +1240,11 @@
       "https://www.leadersadapt.com/best-ceo-coaches/",
       "https://www.sortlist.co.uk/agency/leaders-adapt"
     ],
-    "endorsements": []
+    "endorsements": [],
+    "pricing": {
+      "published": true,
+      "price": "$1,200 per hour; 1:1 retainers $5,000 to $10,000 per month",
+      "source": "https://www.leadersadapt.com/startup-ceo-coaching/"
+    }
   }
 ]
