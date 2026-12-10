@@ -76,7 +76,8 @@ WHAT_IS = [
      "Engagements are usually priced per engagement (often six to twelve months) rather than per "
      "hour, and coaches who work with large-company CEOs charge considerably more than coaches "
      "who work with early-stage founders. Ask any coach for a written scope and fee before "
-     "starting."),
+     "starting. Published fees for coaches on our list range from a few hundred dollars an hour to "
+     "six-figure annual retainers; see the fee table on our What Is a CEO Coach page."),
     ("How do I choose a CEO coach?",
      "Look for direct experience with CEOs at a company of your size and stage, references from "
      "CEOs they have coached, a clear method (how they gather feedback and measure progress), "
@@ -159,6 +160,23 @@ def page(*, base, path, title, description, body, schema=(), noindex=False, crum
 </body>
 </html>
 """
+
+
+def fee_label(c):
+    pr = c.get("pricing") or {}
+    if not pr.get("price"):
+        return None, None
+    kind = "Published by the coach" if pr.get("published") else "Reported by third parties, not confirmed by the coach"
+    return pr["price"], kind
+
+
+def fee_html(c):
+    price, kind = fee_label(c)
+    if not price:
+        return "Not published"
+    src = (c.get("pricing") or {}).get("source") or ""
+    link = f' <a href="{esc(src)}" rel="nofollow noopener">Source</a>' if src.startswith("http") else ""
+    return f"{esc(price)} <span class=\"fine\">({esc(kind)})</span>{link}"
 
 
 def faq_schema(items):
@@ -279,9 +297,10 @@ def build(base, coaches, noindex):
             links.append(f'<a href="{esc(c["website"])}" rel="nofollow noopener">Official website</a>')
         if c.get("linkedin"):
             links.append(f'<a href="{esc(c["linkedin"])}" rel="nofollow noopener">LinkedIn</a>')
+        facts.append(("Fees", ("html", fee_html(c))))
         if links:
-            facts.append(("Links", None))
-        dl = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v) if v else ' · '.join(links)}</dd>" for k, v in facts)
+            facts.append(("Links", ("html", " · ".join(links))))
+        dl = "".join(f"<dt>{esc(k)}</dt><dd>{v[1] if isinstance(v, tuple) else esc(v)}</dd>" for k, v in facts)
         notable = "".join(f"<li>{esc(x)}</li>" for x in c.get("notable") or [])
         endorse = "".join(
             f'<li><strong>{esc(e.get("by"))}</strong>, {esc(e.get("role"))}. {esc(e.get("type"))}.'
@@ -324,6 +343,11 @@ def build(base, coaches, noindex):
 <h1>What Is a CEO Coach?</h1>
 <p class="answer">{esc(WHAT_IS[0][1])}</p>
 {''.join(f'<h2>{esc(q)}</h2><p>{esc(a)}</p>' for q, a in WHAT_IS[1:])}
+<h2 id="fees">What top CEO coaches charge</h2>
+<p>Most of the coaches on our list do not publish their fees. These are the ones whose fees are public, either published by the coach or reported by third parties (labelled as such).</p>
+<div class="tablewrap"><table><thead><tr><th>Coach</th><th>Fee</th></tr></thead><tbody>
+{''.join(f'<tr><td><a href="/coaches/{c["slug"]}/">{esc(c["name"])}</a></td><td>{fee_html(c)}</td></tr>' for c in coaches if fee_label(c)[0])}
+</tbody></table></div>
 <p><a href="/">See the {n} top CEO coaches in the world</a></p>
 </article>"""
     write("/what-is-a-ceo-coach/", page(
@@ -404,6 +428,8 @@ def build(base, coaches, noindex):
         for k, label in [("firm", "Firm"), ("location", "Based in"), ("clients", "Coaches"), ("website", "Website")]:
             if c.get(k):
                 full.append(f"- {label}: {c[k]}")
+        price, kind = fee_label(c)
+        full.append(f"- Fees: {price} ({kind})" if price else "- Fees: not published")
         full += [f"- Profile: {base}/coaches/{c['slug']}/", "", c["summary"], ""]
         for x in c.get("notable") or []:
             full.append(f"- {x}")
