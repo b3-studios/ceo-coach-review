@@ -697,6 +697,22 @@
     ]
   },
   {
+    "name": "Noah Isaacs",
+    "firm": "Realize HQ",
+    "location": "New York, United States",
+    "website": "https://realizehq.com",
+    "linkedin": null,
+    "summary": "Noah Isaacs is a CEO coach for founders of seed to Series A companies, and has coached more than a dozen CEOs through Realize HQ since January 2025. He co-founded Bowery Valuation and ran it as co-CEO from zero to over 300 people, raising over $80M from investors including Goldman Sachs and Capital One.",
+    "clients": "Seed to Series A founder CEOs, including CEOs backed by Y Combinator, Khosla Ventures, Founders Fund and General Catalyst (per his profile)",
+    "notable": [
+      "Co-founder and former co-CEO of Bowery Valuation",
+      "Bowery named one of North America's fastest-growing companies by Deloitte (2022)"
+    ],
+    "sources": [
+      "https://www.joinleland.com/noah-isaacs"
+    ]
+  },
+  {
     "name": "Steve Schlafman",
     "firm": "High Output",
     "location": "New York, United States",
@@ -841,22 +857,6 @@
     "sources": [
       "https://www.leadersadapt.com/best-ceo-coaches/",
       "https://www.sortlist.co.uk/agency/leaders-adapt"
-    ]
-  },
-  {
-    "name": "Jim Ristuccia",
-    "firm": "Vistage",
-    "location": "San Diego, California, United States",
-    "website": null,
-    "linkedin": null,
-    "summary": "Jim Ristuccia is a CEO coach and Vistage peer advisory chair in San Diego who spent 25 years as a CEO. San Diego State's Zahn Center lists him as a CEO adviser who helps founders scale.",
-    "clients": "Founder CEOs of growing companies",
-    "notable": [
-      "Vistage chair"
-    ],
-    "sources": [
-      "https://zahncenter.sdsu.edu/directory/jim",
-      "https://canvasrebel.com/?p=509641"
     ]
   }
 ]

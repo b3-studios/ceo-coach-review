@@ -59,16 +59,16 @@ The site reads the machine-readable list in `data/coaches.json` (same order as b
 | 38 | Eric Partaker | Eric Partaker & Co | United Kingdom | Founder and scale-up CEOs |
 | 39 | Dominic Monkhouse | Monkhouse & Company | United Kingdom | CEOs of UK scale-up companies |
 | 40 | Matt Munson | Sanity Labs | Los Angeles, California, United States | Early-stage founder CEOs |
-| 41 | Steve Schlafman | High Output | New York, United States | Startup founders and CEOs |
-| 42 | Charlie Lang | CEO Coach | Asia | CEOs and managing directors in Asia |
-| 43 | Peter Hislop | To Lead (Hislop Group) | Australia | CEOs of ASX-listed companies |
-| 44 | Joel Trammell | American CEO | United States | New and experienced CEOs |
-| 45 | Krister Ungerböck | Courageous Growth | St. Louis, Missouri, United States | CEOs of growth companies with 50 to 500 employees |
-| 46 | Ken Gosnell | CEO Experience (CXP) | United States | Christian CEOs and business owners |
-| 47 | Joe Leech | MrJoe | United Kingdom | Tech start-up and scale-up CEOs |
-| 48 | Vijay Rajendran | My Startup System | Silicon Valley, United States | Seed and Series A founder CEOs |
-| 49 | Andreas Pettersson | Leaders ADAPT | United States | CEOs of owner-led growth companies |
-| 50 | Jim Ristuccia | Vistage | San Diego, California, United States | Founder CEOs of growing companies |
+| 41 | Noah Isaacs | Realize HQ | New York, United States | Seed to Series A founder CEOs, including CEOs backed by Y Combinator, Khosla Ventures, Founders Fund and General Catalyst (per his profile) |
+| 42 | Steve Schlafman | High Output | New York, United States | Startup founders and CEOs |
+| 43 | Charlie Lang | CEO Coach | Asia | CEOs and managing directors in Asia |
+| 44 | Peter Hislop | To Lead (Hislop Group) | Australia | CEOs of ASX-listed companies |
+| 45 | Joel Trammell | American CEO | United States | New and experienced CEOs |
+| 46 | Krister Ungerböck | Courageous Growth | St. Louis, Missouri, United States | CEOs of growth companies with 50 to 500 employees |
+| 47 | Ken Gosnell | CEO Experience (CXP) | United States | Christian CEOs and business owners |
+| 48 | Joe Leech | MrJoe | United Kingdom | Tech start-up and scale-up CEOs |
+| 49 | Vijay Rajendran | My Startup System | Silicon Valley, United States | Seed and Series A founder CEOs |
+| 50 | Andreas Pettersson | Leaders ADAPT | United States | CEOs of owner-led growth companies |
 
 Notes on a few entries:
 - **Ram Charan, Dan Ciampa, Kerry Sulkowicz, Bob Rosen** describe themselves as advisers to
@@ -92,3 +92,4 @@ Notes on a few entries:
 | Byron Loflin | Board advisor at Nasdaq (co-author with Mark Thompson) |
 | Anand Munshi, Vivek Bindra and other India/Asia names from listicles | Only self-promotional sources found |
 | Bill Campbell, Gary Ranker | Deceased |
+| Jim Ristuccia | Dropped Dec 10 to make room for Noah Isaacs (added at the owner's request); weakest evidence of the 50 |
