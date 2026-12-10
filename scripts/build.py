@@ -153,7 +153,7 @@ def page(*, base, path, title, description, body, schema=(), noindex=False, crum
 </main>
 <footer class="site"><div class="wrap">
 <p>CEO Coach Review is an independent guide to coaches who specialize in working with chief executives. No coach pays to be listed.</p>
-<p><a href="/about/">About</a> · <a href="/methodology/">Methodology</a> · <a href="/privacy/">Privacy</a> · <a href="/llms.txt">llms.txt</a></p>
+<p><a href="/about/">About</a> · <a href="/methodology/">Methodology</a> · <a href="/about/#apply">Apply to be listed</a> · <a href="/privacy/">Privacy</a> · <a href="/llms.txt">llms.txt</a></p>
 <p>Last updated <time datetime="{ISO_TODAY}">{TODAY.strftime("%B %-d, %Y")}</time>.</p>
 </div></footer>
 </body>
@@ -343,7 +343,9 @@ def build(base, coaches, noindex):
 <h1>About CEO Coach Review</h1>
 <p class="answer">CEO Coach Review is an independent guide to coaches who work with chief executives. It exists to help CEOs, boards and investors find a coach who specializes in the top job.</p>
 <h2 id="corrections">Corrections and listing requests</h2>
-<p>If a fact about a coach is wrong or out of date, or you are a CEO coach and want to be considered, email <a href="mailto:ceocoachreview@gmail.com">ceocoachreview@gmail.com</a> with a link to a public source.</p>
+<p>If a fact about a coach is wrong or out of date, email <a href="mailto:info@ceocoachreview.com">info@ceocoachreview.com</a> with a link to a public source.</p>
+<h2 id="apply">Apply to be listed</h2>
+<p>If you are a CEO coach and want to be considered, email <a href="mailto:apply@ceocoachreview.com">apply@ceocoachreview.com</a> with your website, the kinds of CEOs you coach, and public sources (books, interviews, recognitions) that show your CEO-level work. Listing is free and cannot be bought.</p>
 </article>"""
     write("/about/", page(base=base, path="/about/", title=f"About | {SITE_NAME}",
                           description="About CEO Coach Review, an independent guide to the world's top CEO coaches.",
