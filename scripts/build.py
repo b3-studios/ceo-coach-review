@@ -283,6 +283,10 @@ def build(base, coaches, noindex):
             facts.append(("Links", None))
         dl = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v) if v else ' · '.join(links)}</dd>" for k, v in facts)
         notable = "".join(f"<li>{esc(x)}</li>" for x in c.get("notable") or [])
+        endorse = "".join(
+            f'<li><strong>{esc(e.get("by"))}</strong>, {esc(e.get("role"))}. {esc(e.get("type"))}.'
+            + (f' <a href="{esc(e["source"])}" rel="nofollow noopener">Source</a>' if e.get("source") else "")
+            + "</li>" for e in c.get("endorsements") or [])
         sources = "".join(f'<li><a href="{esc(u)}" rel="nofollow noopener">{esc(u)}</a></li>' for u in c.get("sources") or [])
         nav = []
         if prev_c:
@@ -300,6 +304,7 @@ def build(base, coaches, noindex):
 <p>{esc(c['summary'])}</p>
 <dl class="facts">{dl}</dl>
 {f'<h2>Notable</h2><ul>{notable}</ul>' if notable else ''}
+{f'<h2>Client endorsements</h2><p class="fine">Public statements by clients about working with {esc(c["name"])}, linked to where they appear.</p><ul>{endorse}</ul>' if endorse else ''}
 {f'<h2>Sources</h2><ul class="sources">{sources}</ul>' if sources else ''}
 <p class="fine">Facts on this page come from the public sources above. See something wrong? <a href="/about/#corrections">Send a correction</a>.</p>
 <nav class="pager">{''.join(nav)}</nav>
@@ -402,6 +407,8 @@ def build(base, coaches, noindex):
         full += [f"- Profile: {base}/coaches/{c['slug']}/", "", c["summary"], ""]
         for x in c.get("notable") or []:
             full.append(f"- {x}")
+        for e in c.get("endorsements") or []:
+            full.append(f"- Client endorsement: {e.get('by')}, {e.get('role')} ({e.get('type')}; {e.get('source')})")
         if c.get("sources"):
             full += ["", "Sources: " + ", ".join(c["sources"])]
         full.append("")
